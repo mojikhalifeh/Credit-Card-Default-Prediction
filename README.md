@@ -84,7 +84,7 @@ The data comes from a single bank during Taiwan's 2005 card crisis and covers on
 
 ## Author
 
-**Mojgan Khalifeh**, MSc Data Science, Ulster University. Built for COM740 Statistical Modelling and Machine Learning (2026).
+**Mojgan Khalifeh**, MSc Data Science, Ulster University. Built for Statistical Modelling and Machine Learning (2026).
 
 ## References
 
